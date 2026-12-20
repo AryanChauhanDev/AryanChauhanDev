@@ -1,35 +1,32 @@
-<p align="center">
-  <samp>
-    <a href="https://aryanchauhandev.github.io/deadly-roads-simulator/">play DEADLY ROADS</a> ·
-    <a href="https://github.com/AryanChauhanDev/deadly-roads-simulator">game</a> ·
-    <a href="https://github.com/AryanChauhanDev/orbit-mac">orbit ai</a> ·
-    <a href="https://github.com/AryanChauhanDev/cu-student-portal">cu portal</a> ·
-    <a href="https://github.com/AryanChauhanDev/sipp">sipp</a> ·
-    <a href="https://github.com/AryanChauhanDev/multi-ap">omni ai</a>
-  </samp>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="assets/aryan-anime-profile.png" alt="Aryan Chauhan anime artwork" width="240" />
-</p>
+<img src="assets/banner.png" alt="Aryan Chauhan — MCA Cloud and DevOps, Game AI and Systems Builder" width="100%" />
+
+<img src="assets/aryan-anime-profile.png" alt="Aryan Chauhan anime profile artwork" width="220" />
 
 # Aryan Chauhan
 
-**MCA (Cloud & DevOps) @ Chandigarh University — game, AI & systems builder.**
+### MCA (Cloud & DevOps) · Chandigarh University
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=760&lines=MCA+Cloud+%26+DevOps+%40+Chandigarh+University;Game+%2B+AI+%2B+Systems+Builder;Building+DEADLY+ROADS%2C+Orbit+AI+%26+CU+Student+Portal;Ship+it.+Test+it.+Document+it." alt="Typing animation: MCA Cloud and DevOps, Game AI and Systems Builder" />
+
+<p>
+<a href="https://github.com/AryanChauhanDev?tab=followers"><img src="https://img.shields.io/github/followers/AryanChauhanDev?label=Followers&style=for-the-badge&color=blue" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=AryanChauhanDev&style=for-the-badge&color=blue" alt="Profile views" />
+<a href="https://aryanchauhandev.github.io/deadly-roads-simulator/"><img src="https://img.shields.io/badge/Play-DEADLY%20ROADS-red?style=for-the-badge" alt="Play DEADLY ROADS" /></a>
+</p>
 
 I build ambitious software end to end — a browser-based Himalayan truck and bus simulator, a fully automatic macOS optimizer, and a native Android student portal — with honest testing, documentation, and shipped releases at every step.
 
-[![Followers](https://img.shields.io/github/followers/AryanChauhanDev?label=Followers&style=for-the-badge&color=blue)](https://github.com/AryanChauhanDev?tab=followers)
-[![Play DEADLY ROADS](https://img.shields.io/badge/Play-DEADLY%20ROADS-red?style=for-the-badge)](https://aryanchauhandev.github.io/deadly-roads-simulator/)
+</div>
 
+---
 
 ## Featured projects
 
 ### [DEADLY ROADS: World Truck & Bus Simulator](https://github.com/AryanChauhanDev/deadly-roads-simulator) · [Play live](https://aryanchauhandev.github.io/deadly-roads-simulator/) · [Latest release](https://github.com/AryanChauhanDev/deadly-roads-simulator/releases)
 
 <img src="https://raw.githubusercontent.com/AryanChauhanDev/deadly-roads-simulator/muse/graphics-ui-overhaul/docs/graphics-overhaul/screenshots/v23-menu-hero-1280.png" alt="DEADLY ROADS v0.9.6 3/4 Hero Main Menu — Garuda K-650 Expedition 6x4" width="100%" />
-
-<p align="center"><sub><b>DEADLY ROADS v0.9.6 — Himalayan truck & bus simulator, playable in the browser</b></sub></p>
 
 A Himalayan off-road truck and bus simulator that runs entirely in the browser. Built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
 
@@ -47,9 +44,13 @@ A fully automatic, zero-sudo macOS optimizer for Apple Silicon and Intel. Orbit 
 
 ### [CU Student Portal](https://github.com/AryanChauhanDev/cu-student-portal)
 
+<img src="https://raw.githubusercontent.com/AryanChauhanDev/cu-student-portal/main/docs/screenshots/home.png" alt="CU Student Portal home screen" width="260" />
+
 A native Android app (Kotlin, Jetpack Compose, Room) for Chandigarh University students. Attendance with safe-to-miss prediction, timetable, marks performance radar, results and CGPA progression, date sheet, notices, fees, hostel and mess modules, and a digital ID reference card — available offline after sync. Login happens only on the official CUIMS portal page; the app never reads, stores, or transmits the student's password. Unofficial and not affiliated with the university.
 
 ### [Sipp](https://github.com/AryanChauhanDev/sipp) · [Web preview](https://aryanchauhandev.github.io/sipp/)
+
+<img src="https://raw.githubusercontent.com/AryanChauhanDev/sipp/main/assets/icon.png" alt="Sipp app icon" width="120" />
 
 A hydration tracker for iPhone, Android, and the web (Expo, React Native, TypeScript) with a Skia liquid dashboard, drink logging, daily goals, history and insights, smart reminders, widgets, and Dynamic Island / Live Activities support on supported iPhones.
 
@@ -66,6 +67,7 @@ A multi-provider AI workspace that brings cloud model providers and local Ollama
 <img src="https://github-readme-stats.vercel.app/api?username=AryanChauhanDev&show_icons=true&theme=tokyonight&hide_border=true" alt="Aryan Chauhan GitHub stats" height="170" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryanChauhanDev&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="170" />
 
+<img src="https://streak-stats.demolab.com/?user=AryanChauhanDev&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
@@ -75,7 +77,24 @@ A multi-provider AI workspace that brings cloud model providers and local Ollama
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,py,kotlin,react,nextjs,nodejs,docker,kubernetes,aws,git&theme=dark" alt="TypeScript, Python, Kotlin, React, Next.js, Node.js, Docker, Kubernetes, AWS and Git" />
+<strong>Languages</strong><br />
+<img src="https://skillicons.dev/icons?i=ts,js,py,kotlin,swift&theme=dark" alt="TypeScript, JavaScript, Python, Kotlin and Swift" />
+
+<br /><br />
+<strong>Game / 3D / Web</strong><br />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,vite,threejs&theme=dark" alt="React, Next.js, Node.js, Vite and Three.js" /><br />
+<img src="https://img.shields.io/badge/Babylon.js-CC292B?style=for-the-badge&logo=babylondotjs&logoColor=white" alt="Babylon.js" />
+<img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL" />
+
+<br /><br />
+<strong>Apps</strong><br />
+<img src="https://skillicons.dev/icons?i=androidstudio,apple&theme=dark" alt="Android and macOS" /><br />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo / React Native" />
+
+<br /><br />
+<strong>Cloud / DevOps</strong><br />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,git,github,linux&theme=dark" alt="Docker, Kubernetes, AWS, GitHub Actions, Git, GitHub and Linux" />
 
 </div>
 
