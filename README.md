@@ -28,6 +28,8 @@ I build ambitious software end to end — a browser-based Himalayan truck and bu
 
 <img src="https://raw.githubusercontent.com/AryanChauhanDev/deadly-roads-simulator/muse/graphics-ui-overhaul/docs/graphics-overhaul/screenshots/v23-menu-hero-1280.png" alt="DEADLY ROADS v0.9.6 3/4 Hero Main Menu — Garuda K-650 Expedition 6x4" width="100%" />
 
+<p align="center"><sub><b>DEADLY ROADS v0.9.6 — Himalayan truck & bus simulator, playable in the browser</b></sub></p>
+
 A Himalayan off-road truck and bus simulator that runs entirely in the browser. Built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
 
 - **7 distinct levels & mountain realism** — Himalayan Pass, Border Checkpoint Pass, Desert Canyon, Snow Summit (active snowfall), Monsoon Valley (rain & cliffside waterfalls), Autumn Forest, and Night Ridge, complete with timber/Bailey gorge bridges, cantilevered rock-cut half-tunnels, and mud/snow ruts.
