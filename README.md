@@ -26,17 +26,17 @@ I build ambitious software end to end — a browser-based Himalayan truck and bu
 
 ### [DEADLY ROADS: World Truck & Bus Simulator](https://github.com/AryanChauhanDev/deadly-roads-simulator) · [Play live](https://aryanchauhandev.github.io/deadly-roads-simulator/) · [Latest release](https://github.com/AryanChauhanDev/deadly-roads-simulator/releases)
 
-<img src="https://raw.githubusercontent.com/AryanChauhanDev/deadly-roads-simulator/muse/graphics-ui-overhaul/docs/graphics-overhaul/screenshots/m8-level-border-checkpoint.png" alt="DEADLY ROADS Border Checkpoint Pass gameplay" width="100%" />
+<img src="https://raw.githubusercontent.com/AryanChauhanDev/deadly-roads-simulator/muse/graphics-ui-overhaul/docs/graphics-overhaul/screenshots/v22-desktop-chase-1920.png" alt="DEADLY ROADS v0.9.5 Himalayan Pass 1080p chase gameplay" width="100%" />
 
 A Himalayan off-road truck and bus simulator that runs entirely in the browser. Built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
 
-- **7 distinct levels** — Himalayan Pass, Border Checkpoint, Desert Canyon, Snow Summit, Monsoon Valley, Autumn Forest, and Night Ridge — each with different routes, road widths, weather, seasons, and time of day.
-- **150 vehicles** — 50 trucks, 50 buses, and 50 tractors, every model different, with a fleet garage/showroom, search, specifications, and 3D preview.
+- **7 distinct levels** — Himalayan Pass, Border Checkpoint Pass, Desert Canyon, Snow Summit, Monsoon Valley, Autumn Forest, and Night Ridge — each with different routes, road widths, weather, seasons, and time of day.
+- **152 playable vehicles** — 2 original hero vehicles plus 150 distinct GLB fleet models (50 trucks, 50 buses, and 50 tractors), with a split-rail **Fleet Garage & 3D Showroom**, search, specifications, and drive-any support.
 - **Principled steering physics** — Ackermann geometry, a Pacejka-lite tyre model, understeer gradient, self-aligning return, weight transfer, and surface-dependent grip for tarmac, gravel, mud, water, and snow.
 - **Living traffic** — AI trucks and buses negotiate single-lane cliff roads with keep-left driving, side-pass behaviour, passing-bay yielding, following distance, and collision response.
 - **Driver-seat cab view** with a readable dashboard, real telemetry gauges, functional mirrors, animated steering, and a visible driver.
-- **Mobile ready** — on-screen steering wheel/buttons/slider, multi-touch gas and steering, adaptive quality, dynamic resolution, browser frame generation, and a 60 FPS frame-rate lock.
-- Latest release **v0.9.4** · 454 automated tests · zero guardrails on cliff routes, by design.
+- **Cross-platform controls & UI** — live keyboard remapping, menu-context gamepad navigation, neutral-start rotating circular multi-touch steering wheel, landscape & portrait left-handed mirror, adaptive quality, dynamic resolution, browser frame generation, and a 60 FPS frame-rate lock.
+- Live build **v0.9.5** · **1,088 automated tests** · zero guardrails on cliff routes, by design.
 
 ### [Orbit AI](https://github.com/AryanChauhanDev/orbit-mac)
 
