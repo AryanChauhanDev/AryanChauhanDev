@@ -9,7 +9,9 @@
   </samp>
 </p>
 
-<img src="assets/aryan-anime-profile.png" alt="Aryan Chauhan anime artwork" align="right" width="140" />
+<p align="center">
+  <img src="assets/aryan-anime-profile.png" alt="Aryan Chauhan anime artwork" width="240" />
+</p>
 
 # Aryan Chauhan
 
@@ -20,7 +22,6 @@ I build ambitious software end to end — a browser-based Himalayan truck and bu
 [![Followers](https://img.shields.io/github/followers/AryanChauhanDev?label=Followers&style=for-the-badge&color=blue)](https://github.com/AryanChauhanDev?tab=followers)
 [![Play DEADLY ROADS](https://img.shields.io/badge/Play-DEADLY%20ROADS-red?style=for-the-badge)](https://aryanchauhandev.github.io/deadly-roads-simulator/)
 
-<br clear="right" />
 
 ## Featured projects
 
