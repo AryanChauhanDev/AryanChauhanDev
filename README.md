@@ -26,17 +26,16 @@ I build ambitious software end to end — a browser-based Himalayan truck and bu
 
 ### [DEADLY ROADS: World Truck & Bus Simulator](https://github.com/AryanChauhanDev/deadly-roads-simulator) · [Play live](https://aryanchauhandev.github.io/deadly-roads-simulator/) · [Latest release](https://github.com/AryanChauhanDev/deadly-roads-simulator/releases)
 
-<img src="https://raw.githubusercontent.com/AryanChauhanDev/deadly-roads-simulator/muse/graphics-ui-overhaul/docs/graphics-overhaul/screenshots/v23-menu-hero-1280.png" alt="DEADLY ROADS v0.9.6 3/4 Hero Main Menu — Garuda K-650 Expedition 6x4" width="100%" />
+<img src="https://raw.githubusercontent.com/AryanChauhanDev/deadly-roads-simulator/muse/graphics-ui-overhaul/docs/graphics-overhaul/screenshots/v097-menu-1280.png" alt="DEADLY ROADS v0.9.7 3/4 Hero Main Menu — 12 Hardcore Maps & Garuda K-650 Expedition 6x4" width="100%" />
 
-A Himalayan off-road truck and bus simulator that runs entirely in the browser. Built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
+A Himalayan & extreme world off-road truck and bus simulator that runs entirely in the browser. Built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
 
-- **7 distinct levels & mountain realism** — Himalayan Pass, Border Checkpoint Pass, Desert Canyon, Snow Summit (active snowfall), Monsoon Valley (rain & cliffside waterfalls), Autumn Forest, and Night Ridge, complete with timber/Bailey gorge bridges, cantilevered rock-cut half-tunnels, and mud/snow ruts.
+- **12 distinct hardcore maps & CC0 photogrammetry PBR** — Himalayan Pass, Border Checkpoint Pass, Desert Canyon, Snow Summit, Monsoon Valley, Autumn Forest, Night Ridge, plus *Sach Pass Glacial Cornice*, *Yungas Mist Abyss*, *Spiti Shale Gorge*, *Karakoram Glacier Track*, and *Siberian Taiga Mudway*, with 21 Poly Haven CC0 512px textures, alpha-cutout conifer foliage, timber/Bailey bridges, rock-cut half-tunnels, waterfalls, and mud/snow ruts.
 - **152 playable vehicles** — 2 original hero vehicles plus 150 distinct GLB fleet models (50 trucks, 50 buses, and 50 tractors), with a split-rail **Fleet Garage & 3D Showroom**, search, specifications, and drive-any support.
-- **Principled steering physics** — Ackermann geometry, a Pacejka-lite tyre model, understeer gradient, self-aligning return, weight transfer, and surface-dependent grip for tarmac, gravel, mud, water, and snow.
-- **Living traffic** — AI trucks and buses negotiate single-lane cliff roads with keep-left driving, side-pass behaviour, passing-bay yielding, following distance, bounded cliff-tumble physics, and pooled fleet GLB models.
-- **Driver-seat cab view** with a readable dashboard, real telemetry gauges, functional mirrors, animated steering, and a visible driver.
-- **Cross-platform controls, full UI suite & Hindi i18n** — interactive World Map with elevation profile & waypoints, per-orientation Touch Layout Editor, 4-step Survival Guide, English / हिन्दी language switch, procedural UI audio, live keyboard remapping, menu-context gamepad nav, rotating circular multi-touch steering wheel, adaptive quality, browser frame generation, and a 60 FPS frame-rate lock.
-- Live build **v0.9.6** · **1,149 automated tests** + **4/4 E2E** · zero guardrails on cliff routes, by design.
+- **SnowRunner-inspired 6-dial cockpit & working headlights** — unobstructed chrome-bezeled 6-dial binnacle, 8 live telltales, brushed-metal switch bank, yellow/red air-brake knobs, animated H-pattern gearstick, CB radio + coiled mic cord, A-pillar grab handles, and `FALLOFF_STANDARD` headlight beams (`140 m` range, feathered volumetric cones).
+- **Anti-jitter smooth 60 FPS & principled steering** — 120→60 Hz `PoseSmoother` interpolation, `CameraSpringSmoother`, Ackermann geometry, Pacejka-lite tyre model, adaptive quality, browser frame generation, and a 60 FPS frame-rate lock.
+- **Living traffic & cross-platform controls** — AI trucks/buses negotiate single-lane cliff roads with passing-bay yielding and cliff-tumble physics; interactive World Map, Touch Layout Editor, English-only Survival Guide, live keyboard remapping, and multi-touch wheel/pedals.
+- Live build **v0.9.7** · **1,300 automated tests** + **4/4 E2E** · zero guardrails on cliff routes, by design.
 
 ### [Orbit AI](https://github.com/AryanChauhanDev/orbit-mac)
 
