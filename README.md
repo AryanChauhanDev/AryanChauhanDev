@@ -32,10 +32,10 @@ A Himalayan & extreme world off-road truck and bus simulator that runs entirely 
 
 - **12 distinct hardcore maps & CC0 photogrammetry PBR** — Himalayan Pass, Border Checkpoint Pass, Desert Canyon, Snow Summit, Monsoon Valley, Autumn Forest, Night Ridge, plus *Sach Pass Glacial Cornice*, *Yungas Mist Abyss*, *Spiti Shale Gorge*, *Karakoram Glacier Track*, and *Siberian Taiga Mudway*, with 21 Poly Haven CC0 512px textures, alpha-cutout conifer foliage, timber/Bailey bridges, rock-cut half-tunnels, waterfalls, and mud/snow ruts.
 - **152 playable vehicles** — 2 original hero vehicles plus 150 distinct GLB fleet models (50 trucks, 50 buses, and 50 tractors), with a split-rail **Fleet Garage & 3D Showroom**, search, specifications, and drive-any support.
-- **SnowRunner-inspired 6-dial cockpit & working headlights** — unobstructed chrome-bezeled 6-dial binnacle, 8 live telltales, brushed-metal switch bank, yellow/red air-brake knobs, animated H-pattern gearstick, CB radio + coiled mic cord, A-pillar grab handles, and `FALLOFF_STANDARD` headlight beams (`140 m` range, feathered volumetric cones).
+- **SnowRunner-inspired 6-dial cockpit & steering overhaul (`v0.9.8`)** — fixed steering column pitch with a sleek `0.40 m` matte-leather 4-spoke wheel (amber 12-o'clock band, brushed-aluminum spokes & horn crest), brushed-aluminum 6-dial fascia with crisp alpha cutouts and 4 corner hex bolts, proud glowing `AWD`/`BEAM` telltales, glare-clamped night LCD, rugged `CH 19` CB/GPS display, toggle switch pods, red/yellow air-brake knobs, A-pillar grab handles, and `FALLOFF_STANDARD` headlight beams (`140 m` range, feathered volumetric cones).
 - **Anti-jitter smooth 60 FPS & principled steering** — 120→60 Hz `PoseSmoother` interpolation, `CameraSpringSmoother`, Ackermann geometry, Pacejka-lite tyre model, adaptive quality, browser frame generation, and a 60 FPS frame-rate lock.
 - **Living traffic & cross-platform controls** — AI trucks/buses negotiate single-lane cliff roads with passing-bay yielding and cliff-tumble physics; interactive World Map, Touch Layout Editor, English-only Survival Guide, live keyboard remapping, and multi-touch wheel/pedals.
-- Live build **v0.9.7** · **1,300 automated tests** + **4/4 E2E** · zero guardrails on cliff routes, by design.
+- Live build **v0.9.8** · **1,300 automated tests** + **4/4 E2E** · zero guardrails on cliff routes, by design.
 
 ### [Orbit AI](https://github.com/AryanChauhanDev/orbit-mac)
 
