@@ -1,26 +1,27 @@
-<div align="center">
+<p align="center">
+  <samp>
+    <a href="https://aryanchauhandev.github.io/deadly-roads-simulator/">play DEADLY ROADS</a> ·
+    <a href="https://github.com/AryanChauhanDev/deadly-roads-simulator">game</a> ·
+    <a href="https://github.com/AryanChauhanDev/orbit-mac">orbit ai</a> ·
+    <a href="https://github.com/AryanChauhanDev/cu-student-portal">cu portal</a> ·
+    <a href="https://github.com/AryanChauhanDev/sipp">sipp</a> ·
+    <a href="https://github.com/AryanChauhanDev/multi-ap">omni ai</a>
+  </samp>
+</p>
 
-<img src="assets/banner.png" alt="Aryan Chauhan — MCA Cloud and DevOps, Game AI and Systems Builder" width="100%" />
-
-<img src="assets/aryan-anime-profile.png" alt="Aryan Chauhan anime profile artwork" width="220" />
+<img src="assets/aryan-anime-profile.png" alt="Aryan Chauhan anime artwork" align="right" width="180" />
 
 # Aryan Chauhan
 
-### MCA (Cloud & DevOps) · Chandigarh University
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=760&lines=MCA+Cloud+%26+DevOps+%40+Chandigarh+University;Game+%2B+AI+%2B+Systems+Builder;Building+DEADLY+ROADS%2C+Orbit+AI+%26+CU+Student+Portal;Ship+it.+Test+it.+Document+it." alt="Typing animation: MCA Cloud and DevOps, Game AI and Systems Builder" />
-
-<p>
-<a href="https://github.com/AryanChauhanDev?tab=followers"><img src="https://img.shields.io/github/followers/AryanChauhanDev?label=Followers&style=for-the-badge&color=blue" alt="GitHub followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=AryanChauhanDev&style=for-the-badge&color=blue" alt="Profile views" />
-<a href="https://aryanchauhandev.github.io/deadly-roads-simulator/"><img src="https://img.shields.io/badge/Play-DEADLY%20ROADS-red?style=for-the-badge" alt="Play DEADLY ROADS" /></a>
-</p>
+**MCA (Cloud & DevOps) @ Chandigarh University — game, AI & systems builder.**
 
 I build ambitious software end to end — a browser-based Himalayan truck and bus simulator, a fully automatic macOS optimizer, and a native Android student portal — with honest testing, documentation, and shipped releases at every step.
 
-</div>
+[![Followers](https://img.shields.io/github/followers/AryanChauhanDev?label=Followers&style=for-the-badge&color=blue)](https://github.com/AryanChauhanDev?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=AryanChauhanDev&style=for-the-badge&color=blue)
+[![Play DEADLY ROADS](https://img.shields.io/badge/Play-DEADLY%20ROADS-red?style=for-the-badge)](https://aryanchauhandev.github.io/deadly-roads-simulator/)
 
----
+<br clear="right" />
 
 ## Featured projects
 
