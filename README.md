@@ -26,9 +26,11 @@ I build ambitious software end to end — a browser-based Himalayan truck and bu
 
 ### [DEADLY ROADS: World Truck & Bus Simulator](https://github.com/AryanChauhanDev/deadly-roads-simulator) · [Play live](https://aryanchauhandev.github.io/deadly-roads-simulator/) · [Latest release](https://github.com/AryanChauhanDev/deadly-roads-simulator/releases)
 
-<img src="https://raw.githubusercontent.com/AryanChauhanDev/deadly-roads-simulator/muse/graphics-ui-overhaul/docs/graphics-overhaul/screenshots/v099-menu-hardcore-1280.png" alt="DEADLY ROADS v0.9.9 Hardcore Route Grid — 12 Severe/Extreme Maps & Garuda K-650 Expedition 6x4" width="100%" />
+<img src="https://raw.githubusercontent.com/AryanChauhanDev/deadly-roads-simulator/muse/graphics-ui-overhaul/docs/graphics-overhaul/screenshots/v0910-cam4-orbit-scout-1280.png" alt="DEADLY ROADS v0.9.10 Orbit Scout — valley-side 3/4 view on Himalayan Pass" width="100%" />
 
 A Himalayan & extreme world off-road truck and bus simulator that runs entirely in the browser. Built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
+
+- **Pro camera rig (`v0.9.10`, `C` or `1`–`6`)** — centered roof-clearing `Chase`, 6-dial `Cab` with ETS2 apex glance, mesh-clear `Hood` across all 152 vehicles, valley-side `Orbit Scout` (no auto-spin, terrain clamped), cliff-side `Wheel Crawl` fender cam, bus `Passenger` aisle view, plus pointer-drag free-look and scroll zoom.
 
 - **12 hardened extreme maps & 50+ tactical set-pieces (`v0.9.9`)** — all 12 maps raised to **Difficulty 4–5 (9 Extreme)** with tighter `4.3–5.8 m` widths, deeper gorges (`210–510 m`), sharper switchbacks, and reference-game set-pieces: `black_ice_sheet` (*SnowRunner Imandra*), `boulder_chicane` (*BeamNG / Expeditions*), `cliff_washout_pinch` (*ETS2 Kirkenes / Yungas*), `corduroy_mud_trap` (*SnowRunner Taymyr*), and `ridge_gale_saddle`.
 - **Live mud/ice/gust coupling, Quick-Winch & Skill Chain (`v0.9.9`)** — physical mud/rut/ice/washout/gale effects rewarding `4L` + `AWD` + `Diff-Lock` + `Retarder`, **SnowRunner-style Quick-Winch (`Shift+W`)** with 3D taut amber cable to inner-wall anchor bollards, **Live Off-Road Skill Chain & CR Banking** (`RAZOR EDGE`, `BOG CONQUEROR`, `CLEAN LINE`, `BLACK ICE SAVE`, `RETARDER DESCENT`, `NARROW PASS`), and turbo wastegate flutter / chassis clatter / winch chirp audio.
@@ -36,7 +38,7 @@ A Himalayan & extreme world off-road truck and bus simulator that runs entirely 
 - **SnowRunner-inspired 6-dial cockpit & steering overhaul (`v0.9.8`)** — fixed steering column pitch with a sleek `0.40 m` matte-leather 4-spoke wheel (amber 12-o'clock band, brushed-aluminum spokes & horn crest), brushed-aluminum 6-dial fascia with crisp alpha cutouts and 4 corner hex bolts, proud glowing `AWD`/`BEAM` telltales, glare-clamped night LCD, rugged `CH 19` CB/GPS display, toggle switch pods, red/yellow air-brake knobs, A-pillar grab handles, and `FALLOFF_STANDARD` headlight beams (`140 m` range, feathered volumetric cones).
 - **Anti-jitter smooth 60 FPS & principled steering** — 120→60 Hz `PoseSmoother` interpolation, `CameraSpringSmoother`, Ackermann geometry, Pacejka-lite tyre model, adaptive quality, browser frame generation, and a 60 FPS frame-rate lock.
 - **Living traffic & cross-platform controls** — AI trucks/buses negotiate single-lane cliff roads with passing-bay yielding and cliff-tumble physics; interactive World Map, Touch Layout Editor, English-only Survival Guide, live keyboard remapping, and multi-touch wheel/pedals.
-- Live build **v0.9.9** · **1,305 automated tests** + **4/4 desktop E2E** · zero guardrails on cliff routes, by design.
+- Live build **v0.9.10** · **1,310 automated tests** (37 suites) + **desktop E2E & 5/5 camera hotkey QA** · zero guardrails on cliff routes, by design.
 
 ### [Orbit AI](https://github.com/AryanChauhanDev/orbit-mac)
 
