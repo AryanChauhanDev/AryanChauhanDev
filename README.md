@@ -26,9 +26,11 @@ I build ambitious software end to end — a browser-based Himalayan truck and bu
 
 ### [DEADLY ROADS: World Truck & Bus Simulator](https://github.com/AryanChauhanDev/deadly-roads-simulator) · [Play live](https://aryanchauhandev.github.io/deadly-roads-simulator/) · [Latest release](https://github.com/AryanChauhanDev/deadly-roads-simulator/releases)
 
-<img src="https://raw.githubusercontent.com/AryanChauhanDev/deadly-roads-simulator/muse/graphics-ui-overhaul/docs/graphics-overhaul/screenshots/v0910-cam4-orbit-scout-1280.png" alt="DEADLY ROADS v0.9.10 Orbit Scout — valley-side 3/4 view on Himalayan Pass" width="100%" />
+<img src="https://raw.githubusercontent.com/AryanChauhanDev/deadly-roads-simulator/muse/graphics-ui-overhaul/docs/graphics-overhaul/screenshots/v0911-truck-cab-outward-1280.png" alt="DEADLY ROADS v0.9.11 Truck Driving-Seat Outward View — clear glass, visible hood + amber corner poles, live wing mirror, 6-dial cockpit" width="100%" />
 
 A Himalayan & extreme world off-road truck and bus simulator that runs entirely in the browser. Built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
+
+- **Driving-seat outward view & live mirrors (`v0.9.11`)** — ultra-clear `interiorGlassMat` swap inside cab views, slimmed A-pillars, rear-cab snorkel, amber front-corner guide poles, **fixed live wing mirrors** (`backFaceCulling = false`), **3D sunlit granite-and-glacier distant peaks**, natural `1.01 rad` cab FOV, pointer-drag head-look (`±106°`), and SnowRunner-style door-window cliff-lean.
 
 - **Pro camera rig (`v0.9.10`, `C` or `1`–`6`)** — centered roof-clearing `Chase`, 6-dial `Cab` with ETS2 apex glance, mesh-clear `Hood` across all 152 vehicles, valley-side `Orbit Scout` (no auto-spin, terrain clamped), cliff-side `Wheel Crawl` fender cam, bus `Passenger` aisle view, plus pointer-drag free-look and scroll zoom.
 
@@ -38,7 +40,7 @@ A Himalayan & extreme world off-road truck and bus simulator that runs entirely 
 - **SnowRunner-inspired 6-dial cockpit & steering overhaul (`v0.9.8`)** — fixed steering column pitch with a sleek `0.40 m` matte-leather 4-spoke wheel (amber 12-o'clock band, brushed-aluminum spokes & horn crest), brushed-aluminum 6-dial fascia with crisp alpha cutouts and 4 corner hex bolts, proud glowing `AWD`/`BEAM` telltales, glare-clamped night LCD, rugged `CH 19` CB/GPS display, toggle switch pods, red/yellow air-brake knobs, A-pillar grab handles, and `FALLOFF_STANDARD` headlight beams (`140 m` range, feathered volumetric cones).
 - **Anti-jitter smooth 60 FPS & principled steering** — 120→60 Hz `PoseSmoother` interpolation, `CameraSpringSmoother`, Ackermann geometry, Pacejka-lite tyre model, adaptive quality, browser frame generation, and a 60 FPS frame-rate lock.
 - **Living traffic & cross-platform controls** — AI trucks/buses negotiate single-lane cliff roads with passing-bay yielding and cliff-tumble physics; interactive World Map, Touch Layout Editor, English-only Survival Guide, live keyboard remapping, and multi-touch wheel/pedals.
-- Live build **v0.9.10** · **1,310 automated tests** (37 suites) + **desktop E2E & 5/5 camera hotkey QA** · zero guardrails on cliff routes, by design.
+- Live build **v0.9.11** · **1,314 automated tests** (38 suites) + **desktop E2E & outward cab QA** · zero guardrails on cliff routes, by design.
 
 ### [Orbit AI](https://github.com/AryanChauhanDev/orbit-mac)
 
