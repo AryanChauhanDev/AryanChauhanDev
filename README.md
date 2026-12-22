@@ -30,6 +30,8 @@ I build ambitious software end to end — a browser-based Himalayan truck and bu
 
 A Himalayan & extreme world off-road truck and bus simulator that runs entirely in the browser. Built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
 
+- **True Ackermann AI steering & visual bug fixes (`v0.9.14`)** — kinematic bicycle-model steering (`±30°` front wheels, real curved arcs for forward/oncoming/reverse traffic — zero sideways sliding), fixed X-ray tire tracks/dust (`renderingGroupId = 0`), slope-following water crossings (removed stretched cyan cliff ribbon), and matte grounded mudslide plumes.
+
 - **AI grounding & real-life traffic passing (`v0.9.13`)** — eliminated flying wildlife/villagers and floating AI cars/trucks/buses via shared `MountainHeightField` grounding, 4-wheel roadbed contact sampling, GLB bounding refresh, slope-gradient caps, and real-life steering/heading-yaw passing (zero stopped crab-walking).
 
 - **Cliff-fall rescue recovery & 3D mountain disasters (`v0.9.12`)** — Heavy Crane Rescue Recovery (`R` / `Rescue` / `Enter` winch / `2` tow / mobile `VEH → Rescue`) showing exact vertical drop depth, plus biome-matched **3D rockslides, avalanches, mudslides, and tremors** with physical boulder impulses, pulsing alerts, and `+180 CR` survivor bonus.
@@ -44,7 +46,7 @@ A Himalayan & extreme world off-road truck and bus simulator that runs entirely 
 - **SnowRunner-inspired 6-dial cockpit & steering overhaul (`v0.9.8`)** — fixed steering column pitch with a sleek `0.40 m` matte-leather 4-spoke wheel (amber 12-o'clock band, brushed-aluminum spokes & horn crest), brushed-aluminum 6-dial fascia with crisp alpha cutouts and 4 corner hex bolts, proud glowing `AWD`/`BEAM` telltales, glare-clamped night LCD, rugged `CH 19` CB/GPS display, toggle switch pods, red/yellow air-brake knobs, A-pillar grab handles, and `FALLOFF_STANDARD` headlight beams (`140 m` range, feathered volumetric cones).
 - **Anti-jitter smooth 60 FPS & principled steering** — 120→60 Hz `PoseSmoother` interpolation, `CameraSpringSmoother`, Ackermann geometry, Pacejka-lite tyre model, adaptive quality, browser frame generation, and a 60 FPS frame-rate lock.
 - **Living traffic & cross-platform controls** — AI trucks/buses negotiate single-lane cliff roads with passing-bay yielding and cliff-tumble physics; interactive World Map, Touch Layout Editor, English-only Survival Guide, live keyboard remapping, and multi-touch wheel/pedals.
-- Live build **v0.9.13** · **1,325 automated tests** (40 suites) + **desktop E2E & AI grounding QA** · zero guardrails on cliff routes, by design.
+- Live build **v0.9.14** · **1,326 automated tests** (40 suites) + **desktop E2E & Yungas/AI QA** · zero guardrails on cliff routes, by design.
 
 ### [Orbit AI](https://github.com/AryanChauhanDev/orbit-mac)
 
