@@ -30,6 +30,8 @@ I build ambitious software end to end — a browser-based Himalayan truck and bu
 
 A Himalayan & extreme world off-road truck and bus simulator that runs entirely in the browser. Built with Babylon.js, Havok WebAssembly physics, React, TypeScript, and VitePWA.
 
+- **S++ procedural audio for all 152 vehicles (`v0.9.23`)** — phase-locked combustion PCM buffers (I3/I4/I6/V8/V12 & vintage 1/2-cyl thumper tractors), true **EV city buses** (inverter PWM whine + AVAS + regen), spool-lagged turbo & flutter/BOV, Jake brake, auxiliaries (reefer/mixer/hydraulics), tuned multi-tube air horns, starter crank, pneumatic doors/shift hiss, cab insulation, and stereo tunnel/canyon convolution reverb (`43/43` suites, `1,350/1,350` passing tests).
+
 - **AAA cockpits for all 150 vehicles (`v0.9.22`)** — dedicated **ETS2/SnowRunner truck** (unobstructed 6-dial + OLED nav console), **Bus Simulator 21 coach** (65–72% clear panoramic road view + transit terminal), and **Farming Simulator 25 tractor** (narrow RPM pod, 3-spoke wheel + spinner knob, joystick/field monitor, painted hood & vertical exhaust stack) verified live (`0 console errors`, `42–48 pres · 25–27 ren`).
 
 - **150 GLB rig audit, hitch clearance & grounded spawn (`v0.9.20`–`v0.9.21`)** — removed protruding donor suspension blocks & world-AABB wheel rescaling across all 150 GLB trucks/buses/tractors; scaled tractor interiors and cleared rear overhangs on all 50 tractor hitches; paused physics during async launches + preloaded chunks on Winch/Tow; clean front co-driver Bus `Passenger` view (**`60 pres · 30 ren · WebGL2`**, **`0 console errors`** live).
